@@ -1,0 +1,10 @@
+{
+  "name": "Homeworks QS Manager",
+  "short_name": "HWQS",
+  "description": "Lutron Homeworks QS lighting control",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": []
+}

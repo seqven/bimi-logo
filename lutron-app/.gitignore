@@ -1,0 +1,4 @@
+node_modules/
+dist/
+server/data/connection.json
+server/data/devices.json
