@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-white antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .slider {
+    @apply w-full h-2 rounded-full appearance-none cursor-pointer outline-none;
+    background: linear-gradient(
+      to right,
+      var(--slider-fill, theme(colors.amber.400)) 0%,
+      var(--slider-fill, theme(colors.amber.400)) var(--slider-pct, 50%),
+      theme(colors.slate.600) var(--slider-pct, 50%),
+      theme(colors.slate.600) 100%
+    );
+  }
+  .slider::-webkit-slider-thumb {
+    @apply appearance-none w-5 h-5 rounded-full bg-white shadow-md;
+    border: 2px solid var(--slider-fill, theme(colors.amber.400));
+  }
+  .slider::-moz-range-thumb {
+    @apply w-5 h-5 rounded-full bg-white shadow-md border-2 border-amber-400;
+  }
+  .slider.shade {
+    --slider-fill: theme(colors.sky.400);
+  }
+}
